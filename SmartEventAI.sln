@@ -1,0 +1,49 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SmartEventAI.Dominio", "src\SmartEventAI.Dominio\SmartEventAI.Dominio.csproj", "{1D4FAD68-E355-4DE4-932F-0FD492DA3A2D}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SmartEventAI.Aplicacion", "src\SmartEventAI.Aplicacion\SmartEventAI.Aplicacion.csproj", "{9C653D07-81D0-4E6E-91B4-3DF74581B3CD}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SmartEventAI.Infraestructura", "src\SmartEventAI.Infraestructura\SmartEventAI.Infraestructura.csproj", "{39ABA922-7175-42CA-BD06-C00655D67294}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SmartEventAI.Integraciones", "src\SmartEventAI.Integraciones\SmartEventAI.Integraciones.csproj", "{C5D0BEDC-631C-41A0-BC7F-DCEDFE779F1F}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SmartEventAI.Presentacion", "src\SmartEventAI.Presentacion\SmartEventAI.Presentacion.csproj", "{8EB3976D-443E-463A-9C6F-003F1E2AFD9A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1D4FAD68-E355-4DE4-932F-0FD492DA3A2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D4FAD68-E355-4DE4-932F-0FD492DA3A2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D4FAD68-E355-4DE4-932F-0FD492DA3A2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D4FAD68-E355-4DE4-932F-0FD492DA3A2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C653D07-81D0-4E6E-91B4-3DF74581B3CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C653D07-81D0-4E6E-91B4-3DF74581B3CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C653D07-81D0-4E6E-91B4-3DF74581B3CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C653D07-81D0-4E6E-91B4-3DF74581B3CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39ABA922-7175-42CA-BD06-C00655D67294}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39ABA922-7175-42CA-BD06-C00655D67294}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39ABA922-7175-42CA-BD06-C00655D67294}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39ABA922-7175-42CA-BD06-C00655D67294}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5D0BEDC-631C-41A0-BC7F-DCEDFE779F1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5D0BEDC-631C-41A0-BC7F-DCEDFE779F1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5D0BEDC-631C-41A0-BC7F-DCEDFE779F1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5D0BEDC-631C-41A0-BC7F-DCEDFE779F1F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8EB3976D-443E-463A-9C6F-003F1E2AFD9A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EB3976D-443E-463A-9C6F-003F1E2AFD9A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8EB3976D-443E-463A-9C6F-003F1E2AFD9A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EB3976D-443E-463A-9C6F-003F1E2AFD9A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {42868064-1434-4177-8167-FBC0671D81DC}
+	EndGlobalSection
+EndGlobal

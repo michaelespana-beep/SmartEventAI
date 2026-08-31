@@ -1,0 +1,13 @@
+## Build
+bin/
+obj/
+*.user
+.vs/
+
+## Configuración con posibles secretos
+appsettings.json
+.env
+
+## SO / editor
+.DS_Store
+Thumbs.db

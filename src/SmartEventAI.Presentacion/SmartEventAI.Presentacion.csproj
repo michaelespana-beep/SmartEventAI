@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>SmartEventAI.Presentacion</RootNamespace>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SmartEventAI.Dominio\SmartEventAI.Dominio.csproj" />
+    <ProjectReference Include="..\SmartEventAI.Aplicacion\SmartEventAI.Aplicacion.csproj" />
+    <ProjectReference Include="..\SmartEventAI.Infraestructura\SmartEventAI.Infraestructura.csproj" />
+    <ProjectReference Include="..\SmartEventAI.Integraciones\SmartEventAI.Integraciones.csproj" />
+  </ItemGroup>
+
+</Project>

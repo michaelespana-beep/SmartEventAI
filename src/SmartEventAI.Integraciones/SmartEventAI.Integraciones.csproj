@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>SmartEventAI.Integraciones</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MailKit" Version="4.8.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SmartEventAI.Dominio\SmartEventAI.Dominio.csproj" />
+    <ProjectReference Include="..\SmartEventAI.Aplicacion\SmartEventAI.Aplicacion.csproj" />
+  </ItemGroup>
+
+</Project>
